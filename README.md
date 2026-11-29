@@ -14,7 +14,7 @@ PTSource Developer Platform is a professional IDE, Source Code Editor and Compil
 
 ## Download
 
-[![Maintenance](/images/maintained.svg)](https://wiki.ptsource.eu/soft/platform/start)  [![You can download here.](/images/version-21-red.svg)](https://wiki.ptsource.eu/files_windows)  [![You can download here.](/images/download-here-green.svg)](https://wiki.ptsource.eu/files_windows) [![Help here.](/images/docs-here-blue.svg)](https://wiki.ptsource.eu/soft/platform/start)
+[![Maintenance](/images/maintained.svg)](https://wiki.ptsource.eu/soft/platform/start)  [![You can download here.](/images/version-22-red.svg)](https://wiki.ptsource.eu/files_windows)  [![You can download here.](/images/download-here-green.svg)](https://wiki.ptsource.eu/files_windows) [![Help here.](/images/docs-here-blue.svg)](https://wiki.ptsource.eu/soft/platform/start)
 
 ## Screenshots
 
